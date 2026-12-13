@@ -465,7 +465,7 @@ local function fn()
 
 			tbl4.Text(
 				CanvasGroup2,
-				'Auto Bounty  <font transparency="0.62">Night Hub</font>',
+				'Auto Bounty  <font transparency="0.62">Levi Hub</font>',
 				12,
 				"Bold",
 				0,
